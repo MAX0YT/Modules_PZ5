@@ -1,0 +1,6 @@
+C:\Users\valov\Desktop\ЗРЯ Я ТУДА ПОЛЕЗ\Пограммные модули\Valov_PR23101_HashPassword_Test\HashClasses\bin\Debug\HashClasses.dll
+C:\Users\valov\Desktop\ЗРЯ Я ТУДА ПОЛЕЗ\Пограммные модули\Valov_PR23101_HashPassword_Test\HashClasses\bin\Debug\HashClasses.pdb
+C:\Users\valov\Desktop\ЗРЯ Я ТУДА ПОЛЕЗ\Пограммные модули\Valov_PR23101_HashPassword_Test\HashClasses\obj\Debug\HashClasses.csproj.AssemblyReference.cache
+C:\Users\valov\Desktop\ЗРЯ Я ТУДА ПОЛЕЗ\Пограммные модули\Valov_PR23101_HashPassword_Test\HashClasses\obj\Debug\HashClasses.csproj.CoreCompileInputs.cache
+C:\Users\valov\Desktop\ЗРЯ Я ТУДА ПОЛЕЗ\Пограммные модули\Valov_PR23101_HashPassword_Test\HashClasses\obj\Debug\HashClasses.dll
+C:\Users\valov\Desktop\ЗРЯ Я ТУДА ПОЛЕЗ\Пограммные модули\Valov_PR23101_HashPassword_Test\HashClasses\obj\Debug\HashClasses.pdb
